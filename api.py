@@ -18,11 +18,11 @@ CORS(app, resources={
     r"/api/*": {
         "origins": [
             "http://localhost:5173",
-            "https://*.vercel.app"
+            "http://127.0.0.1:5173",
+            "https://heart-disease-prediction-nine-gamma.vercel.app"
         ]
     }
 })
-
 
 # --------------------------------------------------
 # LOAD TRAINED MODEL FILES
